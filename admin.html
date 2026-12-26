@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#101515">
+    <title>Defense Pro | Staff Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css?v=2">
+  </head>
+  <body>
+    <main class="login-view" id="login-view" hidden>
+      <div class="login-card">
+        <img class="admin-logo" src="defense-pro-logo.png" alt="Defense Pro">
+        <p class="eyebrow"><span></span> STAFF PORTAL</p>
+        <h1>Enquiries <em>Dashboard</em></h1>
+        <p class="login-sub">Sign in to review consultation requests, update lead statuses, and export customer enquiries.</p>
+        <form id="login-form" novalidate>
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username" autocomplete="username" placeholder="admin" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          <button class="btn btn-accent" type="submit" id="login-submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="status-msg" id="login-error" role="alert" aria-live="polite"></p>
+        </form>
+        <a class="back-site" href="/">← Back to Defense Pro website</a>
+      </div>
+    </main>
+
+    <div class="app-view" id="app-view" hidden>
+      <header class="topbar">
+        <div class="topbar-brand">
+          <a href="/" aria-label="Defense Pro website"><img class="admin-logo-sm" src="defense-pro-logo.png" alt="Defense Pro"></a>
+          <span class="portal-pill">Staff Portal</span>
+        </div>
+        <div class="topbar-actions">
+          <a class="btn btn-ghost" href="/">View site ↗</a>
+          <button class="btn btn-ghost" type="button" id="refresh-btn">Refresh</button>
+          <a class="btn btn-accent" href="/api/enquiries/export.csv">Export CSV ↓</a>
+          <button class="btn btn-outline" type="button" id="logout-btn">Sign out</button>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <div class="dash-heading">
+          <div>
+            <p class="eyebrow"><span></span> LEAD MANAGEMENT</p>
+            <h1>Customer <em>enquiries</em></h1>
+          </div>
+          <p class="dash-user">Signed in as <strong id="admin-user-label">admin</strong></p>
+        </div>
+
+        <section class="stats-grid" aria-label="Enquiry summary">
+          <div class="stat-card"><span>Total</span><strong id="stat-total">0</strong></div>
+          <div class="stat-card stat-new"><span>New</span><strong id="stat-new">0</strong></div>
+          <div class="stat-card"><span>Contacted</span><strong id="stat-contacted">0</strong></div>
+          <div class="stat-card"><span>Scheduled</span><strong id="stat-scheduled">0</strong></div>
+          <div class="stat-card stat-done"><span>Completed</span><strong id="stat-completed">0</strong></div>
+        </section>
+
+        <section class="filters" aria-label="Filter enquiries">
+          <input type="search" id="filter-search" placeholder="Search by name, phone, reference, service or message...">
+          <select id="filter-status" aria-label="Filter by status">
+            <option value="">All statuses</option>
+            <option value="new">New</option>
+            <option value="contacted">Contacted</option>
+            <option value="scheduled">Scheduled</option>
+            <option value="completed">Completed</option>
+            <option value="archived">Archived</option>
+          </select>
+          <select id="filter-interest" aria-label="Filter by category">
+            <option value="">All categories</option>
+            <option value="Automotive">Automotive</option>
+            <option value="Home &amp; lifestyle">Home &amp; lifestyle</option>
+            <option value="Motorcycle">Motorcycle</option>
+            <option value="Something else">Something else</option>
+          </select>
+        </section>
+
+        <p class="toast" id="dash-toast" role="status" aria-live="polite" hidden></p>
+
+        <section id="enquiries-list" class="enquiries-list" aria-live="polite"></section>
+        <div class="empty-state" id="empty-state" hidden>
+          <h2>No enquiries found</h2>
+          <p>New consultation requests submitted through the website will appear here automatically.</p>
+        </div>
+      </main>
+    </div>
+
+    <script src="admin.js?v=2"></script>
+  </body>
+</html>

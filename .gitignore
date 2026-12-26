@@ -1,0 +1,14 @@
+.env
+data/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+*.sqlite*
+
+# Large raw videos (>100 MB each / ~1 GB total) — upload directly to VPS via SFTP/scp
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
