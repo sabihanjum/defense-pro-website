@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#455650"/>
+      <stop offset="1" stop-color="#182321"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#293330"/>
+      <stop offset="1" stop-color="#101615"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#83d8c5" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#83d8c5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <ellipse cx="620" cy="410" rx="420" ry="260" fill="url(#glow)"/>
+  <path d="M0 500 310 325l150 184 160-165 200 156 155-180 225 180v300H0Z" fill="#192321"/>
+  <path d="M485 800 590 516h60l103 284Z" fill="url(#road)"/>
+  <path d="m610 800 20-112h14l20 112" fill="none" stroke="#80cbb8" stroke-opacity=".48" stroke-width="5" stroke-dasharray="27 28"/>
+  <g fill="none" stroke="#e1e9e4" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
+    <circle cx="445" cy="584" r="73"/>
+    <circle cx="770" cy="584" r="73"/>
+    <path d="m445 584 123-124 106 124H445l85-97h132l65 97m-154-124 34-48h77l46 48m-81-48-25 48"/>
+    <path d="m537 460 69-22m188 146 49-126m-2 0h-54m-341 126-44-132h-63"/>
+  </g>
+  <circle cx="696" cy="490" r="10" fill="#83d8c5"/>
+</svg>
