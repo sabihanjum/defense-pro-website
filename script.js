@@ -261,7 +261,7 @@ if (document.body.dataset.page === "solution") {
         {
           src: "Home%20Lifestyle-20261204T162030Z-1-001/Home%20Lifestyle/sofa-web.mp4",
           videoType: "video/mp4",
-          poster: "Home%20Lifestyle-20261204T162030Z-1-001/Home%20Lifestyle/sofa1.png",
+          poster: "sofa-poster.jpg",
           mediaType: "video",
           portraitVideo: true,
           alt: "Defense Pro Leather protection application on a leather sofa",
